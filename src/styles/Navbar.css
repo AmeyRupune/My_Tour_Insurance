@@ -1,0 +1,118 @@
+/* ===== NAVBAR ===== */
+.navbar {
+  position: sticky;
+  top: 0;
+  width: 100%;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 20px 10%;
+
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  z-index: 1000;
+}
+
+/* ===== LOGO CONTAINER ===== */
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* ===== LOGO IMAGE ===== */
+.logo img {
+  height: 45px;
+  width: auto;
+}
+
+/* ===== TEXT BLOCK ===== */
+.logo-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.1;
+}
+
+/* ===== BRAND NAME ===== */
+.brand {
+  font-size: 26px;
+  font-weight: 700;
+}
+
+/* ===== TAGLINE ===== */
+.tagline {
+  font-size: 11px;
+  letter-spacing: 2px;
+  color: #666;
+}
+
+/* ===== COLORS ===== */
+.blue {
+  color: #0B3D91; /* dark blue */
+}
+
+.green {
+  color: #0a7c3a; /* green */
+}
+
+/* ===== NAV LINKS ===== */
+.navbar a {
+  margin-left: 35px;
+  text-decoration: none;
+
+  font-size: 20px;
+  font-weight: 700;
+
+  color: #333;
+  position: relative;
+
+  transition: all 0.3s ease;
+}
+
+/* ===== HOVER EFFECT ===== */
+.navbar a:hover {
+  color: #0a7c3a;
+  transform: translateY(-2px);
+}
+
+/* ===== UNDERLINE ===== */
+.navbar a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+
+  width: 0%;
+  height: 2px;
+  background: #0a7c3a;
+
+  transition: 0.3s ease;
+}
+
+.navbar a:hover::after {
+  width: 100%;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .logo img {
+    height: 35px;
+  }
+
+  .brand {
+    font-size: 20px;
+  }
+
+  .tagline {
+    font-size: 9px;
+  }
+
+  .navbar a {
+    font-size: 16px;
+    margin-left: 20px;
+  }
+}

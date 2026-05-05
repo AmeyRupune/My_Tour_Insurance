@@ -1,0 +1,64 @@
+.services {
+  padding: 100px 10%;
+  text-align: center;
+
+  /* LIGHT GREEN FADED STRIP */
+  background: linear-gradient(
+    to bottom,
+    #ffffff 0%,
+    #e8f8ef 40%,
+    #d1f2e0 60%,
+    #ffffff 100%
+  );
+}
+
+.services h2 {
+  font-size: 32px;
+  margin-bottom: 20px;
+  color: #0a7c3a;
+}
+
+.services p {
+  color: #444;
+}
+.services {
+  border-top: 1px solid rgba(10, 124, 58, 0.15);
+}
+
+.services h2 {
+  margin-bottom: 40px;
+}
+
+.cards {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+}
+
+.card {
+  width: 250px;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+}
+
+.card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+
+.card h3 {
+  margin: 10px 0;
+}
+
+.card p {
+  padding: 0 10px 20px;
+  color: #555;
+}
